@@ -1,1 +1,4 @@
+Project: FitTrack Mobile App 
+Team: Development Team Alpha 
+Start Date: February 2026
 Features: 1.User authentication 2. Workout tracking
